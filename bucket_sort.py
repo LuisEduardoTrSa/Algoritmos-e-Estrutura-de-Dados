@@ -1,4 +1,5 @@
 # Bucket = balde
+# Big O notation: O(n + k) |K = número de baldes|
 def bucket_sort(lista, quantidade_baldes=10):
     # Verifica se a lista está vazia
     if not lista:
